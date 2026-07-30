@@ -2,7 +2,6 @@
 A modern, responsive, and user-friendly **Text-to-Speech Converter** built using **HTML**, **CSS**, and **JavaScript**. This application leverages the **Web Speech API** to convert written text into natural-sounding speech with customizable voice, speech rate, pitch, and volume settings.
 
 ## 📖 About the Project
-
 The Text-to-Speech Converter enables users to transform typed text into spoken words directly in the browser without requiring external libraries or software installation. It is designed with a clean interface and responsive layout, making it suitable for desktop and mobile devices.
 This project is ideal for beginners who want to learn JavaScript APIs, DOM manipulation, and responsive web development while creating a practical application.
 
@@ -27,17 +26,14 @@ This project is ideal for beginners who want to learn JavaScript APIs, DOM manip
 * Web Speech API
 
 ## 🚀 Getting Started
-
 ### Clone the Repository
 ```bash
 git clone https://github.com/your-username/Text-To-Speech-Converter.git
 ```
-
 ### Navigate to the Project
 ```bash
 cd Text-To-Speech-Converter
 ```
-
 ### Run the Project
 Open the `index.html` file in your preferred web browser.
 No additional installation or dependencies are required.
